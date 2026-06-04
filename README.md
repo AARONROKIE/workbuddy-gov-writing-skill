@@ -1,4 +1,4 @@
-# WorkBuddy 政府公文汇报材料写作技能
+#  政府公文汇报材料写作技能
 
 > **gov-writing** — 政府公文 AI 写作增强技能，适用于 WorkBuddy AI 平台。
 
@@ -52,7 +52,7 @@ workbuddy-gov-writing-skill/
 ## 提示词库概览（共 13 个场景）
 
 1. 口语 → 机关文风  
-2. 风格统一、语气严肃  
+2. 风格统一、语气严肃      
 3. 简洁规范、不重复  
 4. 调整结构、逻辑更清晰  
 5. 重组层次 / 合并段落  
@@ -67,6 +67,5 @@ workbuddy-gov-writing-skill/
 
 ---
 
-**作者**：WorkBuddy AI  
-**平台**：WorkBuddy（腾讯 WorkBuddy）  
-**更新日期**：2026-04-10
+**作者**：AARON LUO  
+**更新日期**：2026-06-04
